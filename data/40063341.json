@@ -7,9 +7,106 @@
     "broadcaster_type": "partner",
     "description": "Président du FC Silmi",
     "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3cdae7df-600c-4833-8dfe-8d2abc5a3b25-profile_image-300x300.png",
-    "offline_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/1d7e5f65-431e-4328-b0ce-567c0b212175-channel_offline_image-1920x1080.png",
+    "offline_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/2763414f-8d62-4772-bb83-7c4993efa3c8-channel_offline_image-1920x1080.png",
     "view_count": 0,
     "created_at": "2013-02-05T19:20:22Z"
   },
-  "schedulers": []
+  "schedulers": [
+    {
+      "id": "eyJzZWdtZW50SUQiOiI4MTkzODYyNC1iYzcyLTRmZjgtYmIyMi00ZDRjZmQxMjkxODciLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
+      "start_time": "2026-11-30T18:30:00Z",
+      "end_time": "2026-11-30T19:30:00Z",
+      "title": "PRÉ LIVE",
+      "canceled_until": null,
+      "category": {
+        "id": "509658",
+        "name": "Just Chatting"
+      },
+      "is_recurring": false
+    },
+    {
+      "id": "eyJzZWdtZW50SUQiOiI1MDc0NzUyYi01NjM3LTQ3ZGEtOTVjMS0wMWE4ODI1NzU4NjkiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
+      "start_time": "2026-11-30T19:30:00Z",
+      "end_time": "2026-12-01T00:00:00Z",
+      "title": "SOIRÉE AVEC LA TEAMMM",
+      "canceled_until": null,
+      "category": {
+        "id": "509658",
+        "name": "Just Chatting"
+      },
+      "is_recurring": false
+    },
+    {
+      "id": "eyJzZWdtZW50SUQiOiI5NWI4ZjJlZS04NzYyLTRlOGEtODVmZS0wNzU0NTU1Mjg5MGMiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
+      "start_time": "2026-12-01T12:00:00Z",
+      "end_time": "2026-12-01T19:00:00Z",
+      "title": "ON TERMINE GTA VI",
+      "canceled_until": null,
+      "category": {
+        "id": "1867279146",
+        "name": "Grand Theft Auto VI"
+      },
+      "is_recurring": false
+    },
+    {
+      "id": "eyJzZWdtZW50SUQiOiI3YTdhNjdkNS1lMTQ1LTQ1M2ItYTY4NS1kNWQ5ZGJiMTU2MzEiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
+      "start_time": "2026-12-02T15:30:00Z",
+      "end_time": "2026-12-02T16:00:00Z",
+      "title": "PRÉ LIVE",
+      "canceled_until": null,
+      "category": {
+        "id": "509658",
+        "name": "Just Chatting"
+      },
+      "is_recurring": false
+    },
+    {
+      "id": "eyJzZWdtZW50SUQiOiI4ZjAwYzg1ZC0xOTgxLTQ0ZGEtOGM3Mi00MDM2MjQ4NTYzMzkiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
+      "start_time": "2026-12-02T16:00:00Z",
+      "end_time": "2026-12-02T18:00:00Z",
+      "title": "RAYMAN FT. XARI",
+      "canceled_until": null,
+      "category": {
+        "id": "436018782",
+        "name": "Rayman Legends Retold"
+      },
+      "is_recurring": false
+    },
+    {
+      "id": "eyJzZWdtZW50SUQiOiIxZDM3YWExYy0yOTM0LTRjZmItYjVkNC0xOTAyODQxNjU2YjYiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
+      "start_time": "2026-12-02T18:00:00Z",
+      "end_time": "2026-12-02T20:00:00Z",
+      "title": "STREAM LIBRE",
+      "canceled_until": null,
+      "category": {
+        "id": "509658",
+        "name": "Just Chatting"
+      },
+      "is_recurring": false
+    },
+    {
+      "id": "eyJzZWdtZW50SUQiOiIyMDhiMzQyYS01YmFmLTQ1ZjEtOGFiNS1kMWUzMjYyNjA1MTUiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
+      "start_time": "2026-12-04T18:30:00Z",
+      "end_time": "2026-12-04T19:00:00Z",
+      "title": "PRÉ LIVE",
+      "canceled_until": null,
+      "category": {
+        "id": "509658",
+        "name": "Just Chatting"
+      },
+      "is_recurring": false
+    },
+    {
+      "id": "eyJzZWdtZW50SUQiOiJjOGEyYWE3OS0wODliLTRjZWEtOGRkNC0xZTIxZDFkNzRiZjIiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
+      "start_time": "2026-12-04T19:00:00Z",
+      "end_time": "2026-12-04T21:00:00Z",
+      "title": "REACT - LOUPS GAROUS ÉP 1 & 2",
+      "canceled_until": null,
+      "category": {
+        "id": "509658",
+        "name": "Just Chatting"
+      },
+      "is_recurring": false
+    }
+  ]
 }
