@@ -13,42 +13,6 @@
   },
   "schedulers": [
     {
-      "id": "eyJzZWdtZW50SUQiOiI4MTkzODYyNC1iYzcyLTRmZjgtYmIyMi00ZDRjZmQxMjkxODciLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
-      "start_time": "2026-11-30T18:30:00Z",
-      "end_time": "2026-11-30T19:30:00Z",
-      "title": "PRÉ LIVE",
-      "canceled_until": null,
-      "category": {
-        "id": "509658",
-        "name": "Just Chatting"
-      },
-      "is_recurring": false
-    },
-    {
-      "id": "eyJzZWdtZW50SUQiOiI1MDc0NzUyYi01NjM3LTQ3ZGEtOTVjMS0wMWE4ODI1NzU4NjkiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
-      "start_time": "2026-11-30T19:30:00Z",
-      "end_time": "2026-12-01T00:00:00Z",
-      "title": "SOIRÉE AVEC LA TEAMMM",
-      "canceled_until": null,
-      "category": {
-        "id": "509658",
-        "name": "Just Chatting"
-      },
-      "is_recurring": false
-    },
-    {
-      "id": "eyJzZWdtZW50SUQiOiI5NWI4ZjJlZS04NzYyLTRlOGEtODVmZS0wNzU0NTU1Mjg5MGMiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
-      "start_time": "2026-12-01T12:00:00Z",
-      "end_time": "2026-12-01T19:00:00Z",
-      "title": "ON TERMINE GTA VI",
-      "canceled_until": null,
-      "category": {
-        "id": "1867279146",
-        "name": "Grand Theft Auto VI"
-      },
-      "is_recurring": false
-    },
-    {
       "id": "eyJzZWdtZW50SUQiOiI3YTdhNjdkNS1lMTQ1LTQ1M2ItYTY4NS1kNWQ5ZGJiMTU2MzEiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
       "start_time": "2026-12-02T15:30:00Z",
       "end_time": "2026-12-02T16:00:00Z",
