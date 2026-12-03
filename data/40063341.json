@@ -13,42 +13,6 @@
   },
   "schedulers": [
     {
-      "id": "eyJzZWdtZW50SUQiOiI3YTdhNjdkNS1lMTQ1LTQ1M2ItYTY4NS1kNWQ5ZGJiMTU2MzEiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
-      "start_time": "2026-12-02T15:30:00Z",
-      "end_time": "2026-12-02T16:00:00Z",
-      "title": "PRÉ LIVE",
-      "canceled_until": null,
-      "category": {
-        "id": "509658",
-        "name": "Just Chatting"
-      },
-      "is_recurring": false
-    },
-    {
-      "id": "eyJzZWdtZW50SUQiOiI4ZjAwYzg1ZC0xOTgxLTQ0ZGEtOGM3Mi00MDM2MjQ4NTYzMzkiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
-      "start_time": "2026-12-02T16:00:00Z",
-      "end_time": "2026-12-02T18:00:00Z",
-      "title": "RAYMAN FT. XARI",
-      "canceled_until": null,
-      "category": {
-        "id": "436018782",
-        "name": "Rayman Legends Retold"
-      },
-      "is_recurring": false
-    },
-    {
-      "id": "eyJzZWdtZW50SUQiOiIxZDM3YWExYy0yOTM0LTRjZmItYjVkNC0xOTAyODQxNjU2YjYiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
-      "start_time": "2026-12-02T18:00:00Z",
-      "end_time": "2026-12-02T20:00:00Z",
-      "title": "STREAM LIBRE",
-      "canceled_until": null,
-      "category": {
-        "id": "509658",
-        "name": "Just Chatting"
-      },
-      "is_recurring": false
-    },
-    {
       "id": "eyJzZWdtZW50SUQiOiIyMDhiMzQyYS01YmFmLTQ1ZjEtOGFiNS1kMWUzMjYyNjA1MTUiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
       "start_time": "2026-12-04T18:30:00Z",
       "end_time": "2026-12-04T19:00:00Z",
