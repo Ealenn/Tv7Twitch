@@ -13,18 +13,6 @@
   },
   "schedulers": [
     {
-      "id": "eyJzZWdtZW50SUQiOiJiODg2MGI0My1kYjcxLTRhOWYtOWU0OC01MGM5N2NmMGFmODIiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
-      "start_time": "2026-12-03T11:00:00Z",
-      "end_time": "2026-12-03T15:00:00Z",
-      "title": "LYCANS 2 OMG on essaye ça en live",
-      "canceled_until": null,
-      "category": {
-        "id": "57204140",
-        "name": "Lycans 2"
-      },
-      "is_recurring": false
-    },
-    {
       "id": "eyJzZWdtZW50SUQiOiI1ZWViNTEyMi1mN2ZjLTRhOTctOWYwYS05OWI1NzlmNzI1MjEiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
       "start_time": "2026-12-04T11:00:00Z",
       "end_time": "2026-12-04T16:00:00Z",
@@ -249,6 +237,18 @@
       "category": {
         "id": "1494074023",
         "name": "Lycans"
+      },
+      "is_recurring": true
+    },
+    {
+      "id": "eyJzZWdtZW50SUQiOiIxY2JhOGIxNS00MzEwLTRiNGYtODc1MS1iMGZlOGExNDVhZDIiLCJpc29ZZWFyIjoyMDI3LCJpc29XZWVrIjo2fQ==",
+      "start_time": "2027-02-08T12:00:00Z",
+      "end_time": "2027-02-08T16:00:00Z",
+      "title": "Le lundi c'est culture !",
+      "canceled_until": null,
+      "category": {
+        "id": "338715930",
+        "name": "Maitre des Fleurs"
       },
       "is_recurring": true
     }

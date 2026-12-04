@@ -13,18 +13,6 @@
   },
   "schedulers": [
     {
-      "id": "eyJzZWdtZW50SUQiOiJkNjNlOGNhYi03YmIzLTQzZDEtYTNlZC04NWRhZjA0MjEzMjYiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
-      "start_time": "2026-12-03T16:00:00Z",
-      "end_time": "2026-12-03T19:00:00Z",
-      "title": "Mandatory vs SGE (BO3)",
-      "canceled_until": null,
-      "category": {
-        "id": "516575",
-        "name": "VALORANT"
-      },
-      "is_recurring": false
-    },
-    {
       "id": "eyJzZWdtZW50SUQiOiIzMDg2YTRhMC1lZGU1LTQyYTctODQyYS0xNDg4M2Y3MTc3YjUiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo0OX0=",
       "start_time": "2026-12-04T19:00:00Z",
       "end_time": "2026-12-04T23:00:00Z",
