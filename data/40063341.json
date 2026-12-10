@@ -13,30 +13,6 @@
   },
   "schedulers": [
     {
-      "id": "eyJzZWdtZW50SUQiOiJmOGU1ZTg5NS1lNTkyLTRmMWUtODk0Yi01MDE4ZjExNjQzMGQiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1MH0=",
-      "start_time": "2026-12-09T16:00:00Z",
-      "end_time": "2026-12-09T18:00:00Z",
-      "title": "STREAM LIBRE",
-      "canceled_until": null,
-      "category": {
-        "id": "509658",
-        "name": "Just Chatting"
-      },
-      "is_recurring": false
-    },
-    {
-      "id": "eyJzZWdtZW50SUQiOiI0MTYwNmUwOS1hMmE2LTQ5NDYtODQ1Ni1iMWQxMDkwMTRjNWMiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1MH0=",
-      "start_time": "2026-12-10T11:00:00Z",
-      "end_time": "2026-12-10T13:00:00Z",
-      "title": "OPENING CARTES NBA",
-      "canceled_until": null,
-      "category": {
-        "id": "509658",
-        "name": "Just Chatting"
-      },
-      "is_recurring": false
-    },
-    {
       "id": "eyJzZWdtZW50SUQiOiI4YTNhMDEyOS00M2I0LTQ2NjgtYjgwNi1mN2MyM2I1ZDllZGUiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1MH0=",
       "start_time": "2026-12-11T19:00:00Z",
       "end_time": "2026-12-11T23:00:00Z",
