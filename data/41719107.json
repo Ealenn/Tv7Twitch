@@ -13,14 +13,38 @@
   },
   "schedulers": [
     {
-      "id": "eyJzZWdtZW50SUQiOiJmYjllZTc0Zi03YmJlLTQzYTgtYTA0OC1kMGU0OGEyOWY1ZDIiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1MH0=",
-      "start_time": "2026-12-12T19:00:00Z",
-      "end_time": "2026-12-12T21:00:00Z",
+      "id": "eyJzZWdtZW50SUQiOiJmM2IwNDc0NS05YjA5LTQ0ZDgtOTdkMy1hYTQ5ODM4M2FkMGQiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1MH0=",
+      "start_time": "2026-12-13T11:00:00Z",
+      "end_time": "2026-12-13T17:00:00Z",
       "title": "ON RETOURNE SUR POE",
       "canceled_until": null,
       "category": {
         "id": "1702520304",
         "name": "Path of Exile 2"
+      },
+      "is_recurring": false
+    },
+    {
+      "id": "eyJzZWdtZW50SUQiOiIwMWVhNDgzMS03ZWE1LTQ3ZjctOGIzZC1kOGNmNWE3OTQ1ZGQiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1MH0=",
+      "start_time": "2026-12-13T18:00:00Z",
+      "end_time": "2026-12-13T21:00:00Z",
+      "title": "On commente les RLCS avec @Kennystream",
+      "canceled_until": null,
+      "category": {
+        "id": "30921",
+        "name": "Rocket League"
+      },
+      "is_recurring": false
+    },
+    {
+      "id": "eyJzZWdtZW50SUQiOiIwZmQ3ZmZkZi03MWZkLTRiMWQtOWZlYi1jMDEzMzgxOTBkNTAiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1MX0=",
+      "start_time": "2026-12-14T19:30:00Z",
+      "end_time": "2026-12-14T23:00:00Z",
+      "title": "Soirée du lundi",
+      "canceled_until": null,
+      "category": {
+        "id": "509658",
+        "name": "Just Chatting"
       },
       "is_recurring": false
     }
