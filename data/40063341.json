@@ -13,18 +13,6 @@
   },
   "schedulers": [
     {
-      "id": "eyJzZWdtZW50SUQiOiJlMjYzNTFhNS0wMmJmLTRmZWQtODc3YS00OTI4NzIyOTBjOGYiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1MH0=",
-      "start_time": "2026-12-12T23:00:00Z",
-      "end_time": "2026-12-13T22:00:00Z",
-      "title": "RUSH MASTER FT. KAMETO",
-      "canceled_until": null,
-      "category": {
-        "id": "21779",
-        "name": "League of Legends"
-      },
-      "is_recurring": false
-    },
-    {
       "id": "eyJzZWdtZW50SUQiOiJhNTNjZWM2ZS02NmU0LTQ2MzktYWVmZi1iYThlZTE0YzcyMjkiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1MH0=",
       "start_time": "2026-12-13T23:00:00Z",
       "end_time": "2026-12-14T22:00:00Z",
