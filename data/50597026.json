@@ -13,18 +13,6 @@
   },
   "schedulers": [
     {
-      "id": "eyJzZWdtZW50SUQiOiIwMmUxMzRiNS01MTJjLTQ1MDEtYWE0OS1mNGVhODg4ZTZiMjkiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1MX0=",
-      "start_time": "2026-12-16T11:00:00Z",
-      "end_time": "2026-12-16T16:00:00Z",
-      "title": "Suite du presque GOTY",
-      "canceled_until": null,
-      "category": {
-        "id": "2067181260",
-        "name": "The Legend of Zelda: Ocarina of Time"
-      },
-      "is_recurring": false
-    },
-    {
       "id": "eyJzZWdtZW50SUQiOiJjYzAxZDk1YS02MGI5LTRmN2MtOTVjYy1iYjYzNzRlMmViODEiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1MX0=",
       "start_time": "2026-12-17T11:30:00Z",
       "end_time": "2026-12-17T16:30:00Z",
@@ -246,6 +234,18 @@
       "category": {
         "id": "338715930",
         "name": "Maitre des Fleurs"
+      },
+      "is_recurring": true
+    },
+    {
+      "id": "eyJzZWdtZW50SUQiOiJkMWY5Yjc1Mi0wMTA0LTQ0YmEtYTkwZS0wZmJjN2RlOWQ1MTgiLCJpc29ZZWFyIjoyMDI3LCJpc29XZWVrIjo3fQ==",
+      "start_time": "2027-02-16T11:00:00Z",
+      "end_time": "2027-02-16T15:00:00Z",
+      "title": "Lycans",
+      "canceled_until": null,
+      "category": {
+        "id": "1494074023",
+        "name": "Lycans"
       },
       "is_recurring": true
     }
