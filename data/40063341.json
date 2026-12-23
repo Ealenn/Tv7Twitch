@@ -13,30 +13,6 @@
   },
   "schedulers": [
     {
-      "id": "eyJzZWdtZW50SUQiOiJmM2MxZDA2OS1iYWVhLTRjMzAtOTE1Yi00ZDJiZmE5YTI3ZTIiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1Mn0=",
-      "start_time": "2026-12-22T13:00:00Z",
-      "end_time": "2026-12-22T14:00:00Z",
-      "title": "🎙️ PRÉ-LIVE",
-      "canceled_until": null,
-      "category": {
-        "id": "509658",
-        "name": "Just Chatting"
-      },
-      "is_recurring": false
-    },
-    {
-      "id": "eyJzZWdtZW50SUQiOiIwYmJlNDRhZS01MjJjLTRhYmEtYWJkMS0zZmMwNGFiMDRkNDUiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1Mn0=",
-      "start_time": "2026-12-22T14:00:00Z",
-      "end_time": "2026-12-22T18:00:00Z",
-      "title": "⛷️ ON CONTINUE DE GÉRER NOTRE STATION DE SKI",
-      "canceled_until": null,
-      "category": {
-        "id": "1770684628",
-        "name": "Ski-E-O! Ski Resort Tycoon"
-      },
-      "is_recurring": false
-    },
-    {
       "id": "eyJzZWdtZW50SUQiOiIzNTI4YWMxOC1hMTEzLTRiMjQtOWY5Ny0yMWViMDlmODAzNGQiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1Mn0=",
       "start_time": "2026-12-23T13:00:00Z",
       "end_time": "2026-12-23T14:00:00Z",
