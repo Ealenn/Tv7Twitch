@@ -7,9 +7,70 @@
     "broadcaster_type": "partner",
     "description": "Président du FC Silmi",
     "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3cdae7df-600c-4833-8dfe-8d2abc5a3b25-profile_image-300x300.png",
-    "offline_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/4b9eb35f-d539-4a50-a2bf-6d95f8eaf4d2-channel_offline_image-1920x1080.png",
+    "offline_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/095b82db-572f-4d09-ba83-8ee7c34d2e0d-channel_offline_image-1920x1080.png",
     "view_count": 0,
     "created_at": "2013-02-05T19:20:22Z"
   },
-  "schedulers": []
+  "schedulers": [
+    {
+      "id": "eyJzZWdtZW50SUQiOiIxNTk0MGQ3Yi02ZjA4LTQwMDgtOTljNi1jYTlhZmI3ZjFmNTAiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1M30=",
+      "start_time": "2026-12-29T13:00:00Z",
+      "end_time": "2026-12-29T14:00:00Z",
+      "title": "PRÉ LIVE",
+      "canceled_until": null,
+      "category": {
+        "id": "509658",
+        "name": "Just Chatting"
+      },
+      "is_recurring": false
+    },
+    {
+      "id": "eyJzZWdtZW50SUQiOiI4YmE2Y2VlZC0xYmRhLTRiZTEtOWViOS00MmE4YWJmOGY1NTgiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1M30=",
+      "start_time": "2026-12-29T14:00:00Z",
+      "end_time": "2026-12-29T18:00:00Z",
+      "title": "EN ARENA AVEC VOUS & DES CADEAUX À GAGNER",
+      "canceled_until": null,
+      "category": {
+        "id": "21779",
+        "name": "League of Legends"
+      },
+      "is_recurring": false
+    },
+    {
+      "id": "eyJzZWdtZW50SUQiOiIzNDljNjQ1OS01ZThlLTRjYTgtYTUzOC00OWM3NjhkY2FlYTMiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1M30=",
+      "start_time": "2026-12-30T13:00:00Z",
+      "end_time": "2026-12-30T14:00:00Z",
+      "title": "PRÉ LIVE",
+      "canceled_until": null,
+      "category": {
+        "id": "509658",
+        "name": "Just Chatting"
+      },
+      "is_recurring": false
+    },
+    {
+      "id": "eyJzZWdtZW50SUQiOiI2NDk3NDA5MS04ZWVjLTQzOGYtYjMyZC02YmY3NDllZDI5MmIiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1M30=",
+      "start_time": "2026-12-30T14:00:00Z",
+      "end_time": "2026-12-30T16:00:00Z",
+      "title": "STREAM LIBRE",
+      "canceled_until": null,
+      "category": {
+        "id": "509658",
+        "name": "Just Chatting"
+      },
+      "is_recurring": false
+    },
+    {
+      "id": "eyJzZWdtZW50SUQiOiJhZWI0YmZmNi1hYWEzLTRkMjktOWYwYi05MTA4ZmVlMTI2ZWUiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1M30=",
+      "start_time": "2027-01-02T11:00:00Z",
+      "end_time": "2027-01-02T13:00:00Z",
+      "title": "STREAM LIBRE",
+      "canceled_until": null,
+      "category": {
+        "id": "509658",
+        "name": "Just Chatting"
+      },
+      "is_recurring": false
+    }
+  ]
 }
