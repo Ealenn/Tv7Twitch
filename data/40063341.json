@@ -13,30 +13,6 @@
   },
   "schedulers": [
     {
-      "id": "eyJzZWdtZW50SUQiOiIxNTk0MGQ3Yi02ZjA4LTQwMDgtOTljNi1jYTlhZmI3ZjFmNTAiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1M30=",
-      "start_time": "2026-12-29T13:00:00Z",
-      "end_time": "2026-12-29T14:00:00Z",
-      "title": "PRÉ LIVE",
-      "canceled_until": null,
-      "category": {
-        "id": "509658",
-        "name": "Just Chatting"
-      },
-      "is_recurring": false
-    },
-    {
-      "id": "eyJzZWdtZW50SUQiOiI4YmE2Y2VlZC0xYmRhLTRiZTEtOWViOS00MmE4YWJmOGY1NTgiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1M30=",
-      "start_time": "2026-12-29T14:00:00Z",
-      "end_time": "2026-12-29T18:00:00Z",
-      "title": "EN ARENA AVEC VOUS & DES CADEAUX À GAGNER",
-      "canceled_until": null,
-      "category": {
-        "id": "21779",
-        "name": "League of Legends"
-      },
-      "is_recurring": false
-    },
-    {
       "id": "eyJzZWdtZW50SUQiOiIzNDljNjQ1OS01ZThlLTRjYTgtYTUzOC00OWM3NjhkY2FlYTMiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1M30=",
       "start_time": "2026-12-30T13:00:00Z",
       "end_time": "2026-12-30T14:00:00Z",
