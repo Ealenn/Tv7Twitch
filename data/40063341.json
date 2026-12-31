@@ -13,30 +13,6 @@
   },
   "schedulers": [
     {
-      "id": "eyJzZWdtZW50SUQiOiIzNDljNjQ1OS01ZThlLTRjYTgtYTUzOC00OWM3NjhkY2FlYTMiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1M30=",
-      "start_time": "2026-12-30T13:00:00Z",
-      "end_time": "2026-12-30T14:00:00Z",
-      "title": "PRÉ LIVE",
-      "canceled_until": null,
-      "category": {
-        "id": "509658",
-        "name": "Just Chatting"
-      },
-      "is_recurring": false
-    },
-    {
-      "id": "eyJzZWdtZW50SUQiOiI2NDk3NDA5MS04ZWVjLTQzOGYtYjMyZC02YmY3NDllZDI5MmIiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1M30=",
-      "start_time": "2026-12-30T14:00:00Z",
-      "end_time": "2026-12-30T16:00:00Z",
-      "title": "STREAM LIBRE",
-      "canceled_until": null,
-      "category": {
-        "id": "509658",
-        "name": "Just Chatting"
-      },
-      "is_recurring": false
-    },
-    {
       "id": "eyJzZWdtZW50SUQiOiJhZWI0YmZmNi1hYWEzLTRkMjktOWYwYi05MTA4ZmVlMTI2ZWUiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1M30=",
       "start_time": "2027-01-02T11:00:00Z",
       "end_time": "2027-01-02T13:00:00Z",
